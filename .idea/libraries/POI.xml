@@ -1,0 +1,29 @@
+<component name="libraryTable">
+  <library name="POI">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-ooxml-full-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-ooxml-lite-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/slf4j-api-1.7.36.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-javadoc-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/jakarta.activation-2.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/jakarta.xml.bind-api-3.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/SparseBitSet-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-compress-1.21.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-io-2.11.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/xmlbeans-5.1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-ooxml-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/log4j-api-2.18.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-logging-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-math3-3.6.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-collections4-4.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-examples-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/commons-codec-1.15.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/curvesapi-1.07.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-excelant-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-5.2.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Library/POI/poi-scratchpad-5.2.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

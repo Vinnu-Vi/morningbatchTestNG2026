@@ -3,10 +3,12 @@ package testscript;
 import methods.AppDependentMethods;
 import methods.AppIndependentMethods;
 import org.openqa.selenium.WebDriver;
+import org.testng.annotations.Test;
+
 import java.util.Map;
 
 public class TestScript {
-
+    @Test
     public static void TS_LoginAndLogout(){
         WebDriver oBrowser = null;
         Map<String, String> objData = null;
